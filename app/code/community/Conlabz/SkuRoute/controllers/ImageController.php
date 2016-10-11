@@ -1,14 +1,19 @@
 <?php
 
 /**
- * @package 
+ * @package Conlabz_SkuRoute
  * @author Cornelius Adams (conlabz GmbH) <cornelius.adams@conlabz.de>
  */
-class Conlabz_SkuRoute_ImageController
-    extends Mage_Core_Controller_Front_Action
+class Conlabz_SkuRoute_ImageController extends Mage_Core_Controller_Front_Action
 {
+    /**
+     * @var int
+     */
     protected $_width;
-    
+
+    /**
+     * @var int
+     */
     protected $_height;
     
     protected function _construct() 

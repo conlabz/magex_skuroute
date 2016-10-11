@@ -1,0 +1,15 @@
+{
+    "name": "conlabz/magex_skuroute",
+    "type": "magento-module",
+    "description": "cannonical product url with sku",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "conlabz GmbH",
+            "email": "info@conlabz.de"
+        }
+    ],
+    "require": {
+        "magento-hackathon/magento-composer-installer": "*"
+    }
+}
