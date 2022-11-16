@@ -24,7 +24,7 @@ class Conlabz_SkuRoute_Helper_Image extends Mage_Catalog_Helper_Image
     
     public function getMime()
     {
-        $imgSize = $this->_getImageSize();
+        $imgSize = $this->getImageSize();
         return $imgSize['mime'];
     }
     
