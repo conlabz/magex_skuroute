@@ -1,0 +1,3 @@
+include:
+  - project: gitlab/templates
+    file: composer/publish-single.yml
