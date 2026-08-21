@@ -2,13 +2,13 @@
 <config>
     <modules>
         <Conlabz_SkuRoute>
-            <version>1.0.0</version>
+            <version>1.1.0</version>
         </Conlabz_SkuRoute>
     </modules>
     <global>
         <rewrite>
             <skuroute>
-                <from><![CDATA[#^([a-z0-9_^/])?/sku/(.*[^/])/?$#]]></from>
+                <from><![CDATA[#^/?([^/]+/)?sku/(.+?)/?$#]]></from>
                 <to><![CDATA[catalog/product/view/sku/$2]]></to>
                 <complete>1</complete>
             </skuroute>
@@ -44,6 +44,22 @@
                     </addproductidfromsku>
                 </observers>
             </controller_action_predispatch_catalog_product_view>
+            <controller_action_layout_generate_blocks_after>
+                <observers>
+                    <skuroute_add_canonical_url>
+                        <class>skuroute/observer</class>
+                        <type>singleton</type>
+                        <method>addCanonicalUrl</method>
+                    </skuroute_add_canonical_url>
+                </observers>
+            </controller_action_layout_generate_blocks_after>
         </events>
     </frontend>
+    <default>
+        <catalog>
+            <skuroute>
+                <allowed_sizes>100,200,300,400,600,800,1000</allowed_sizes>
+            </skuroute>
+        </catalog>
+    </default>
 </config>
