@@ -1,6 +1,7 @@
 {
     "name": "conlabz/magex_skuroute",
     "type": "magento-module",
+    "license": "MIT",
     "description": "Product page and product image access by SKU",
     "version": "1.1.0",
     "authors": [
