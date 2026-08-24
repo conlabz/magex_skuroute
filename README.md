@@ -9,8 +9,17 @@ The module has two functions:
 
 ## Installation
 
-1. Copy the files with modman or with the Composer installer.
-2. Clear the Magento cache.
+Use modman or Composer (recommended):
+
+```bash
+modman clone <repository-url>
+```
+
+```bash
+composer require conlabz/magex_skuroute
+```
+
+Then clear the Magento cache.
 
 The module does not change the database. There are no install scripts.
 
